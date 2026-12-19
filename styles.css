@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+  body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+
+button {
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  cursor: pointer;
+
+}  
+    #container {
+    background-color: rgb(216, 216, 210);
+    display: flex;
+    flex-wrap: wrap;
+    aspect-ratio: 1;
+    margin: 0 auto;
+    width: min(960px, 90vw);
+    border: 1px solid black;
+
+}
+
+    .box {
+        flex: 0 0 var(--box-size);
+        aspect-ratio: 1;
+        background-color: white;
+        border: 1px solid gray;
+    }
